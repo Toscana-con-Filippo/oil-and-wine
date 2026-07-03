@@ -1,0 +1,14 @@
+{
+  "name": "Oil & Wine",
+  "short_name": "Oil & Wine",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#fffaf0",
+  "background_color": "#fffaf0",
+  "display": "standalone"
+}

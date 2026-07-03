@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://filippo-oil-and-wine.moghito.com/sitemap.xml
